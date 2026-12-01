@@ -12,7 +12,7 @@ export default function hello() {
 
 const styles = StyleSheet.create({
     container: {
-        flex: 1,
+        fljustifyContentex: 1,
         justifyContent: "center",
         alignItems: "center",
         backgroundColor: "#f1f5f9",
