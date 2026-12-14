@@ -4,4 +4,4 @@ const API_URL =
 "prepTimeMinutes,cookTimeMinutes,mealType";
 export default API_URL;
 
-export const STUDENT_API_URL = "http://localhost:3000/api/students";
+export const STUDENT_API_URL = "http://10.231.26.127:3000/api/students";
