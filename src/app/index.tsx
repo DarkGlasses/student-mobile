@@ -15,6 +15,7 @@ export default function index() {
         <Link href="/calc" style={styles.link}>6. Calculate  </Link>
         <Link href="/recipes" style={styles.link}>7. Recipe  </Link>
         <Link href="/students" style={styles.link}>8. Students  </Link>
+        <Link href="/shop" style={styles.link}>9. Shop  </Link>
       </View>
     </ScrollView>
   )

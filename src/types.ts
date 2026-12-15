@@ -16,3 +16,13 @@ export type Student = {
     age: number;
     major: string;
 }
+
+export type Product = {
+    id: number;
+    title: string;
+    Essence: string;
+    price: number;
+    category: string;
+    rating: number;
+    thumbnail: string;
+}
