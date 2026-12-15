@@ -9,8 +9,8 @@ export default function Shop() {
         <Text style={styles.text}>เปิดร้านเวลา : 8.00 น.</Text>
         <Text style={styles.text}>เจ้าของร้าน: นายสิทธิโชค คิดดี</Text>
         <Text style={styles.text}>รหัสนักศึกษา: 68319010015</Text>
-        <Link href={'/products'}>ดูสินค้า</Link>
-        <Link href={'/order'}>คำนวนสินค้า</Link>
+        <Link href={'/products'} style={styles.btn}>ดูสินค้า</Link>
+        <Link href={'/order'} style={styles.btn}>คำนวนสินค้า</Link>
       </View>
     </View>
   );
@@ -47,21 +47,11 @@ const styles = StyleSheet.create({
   },
   btn: {
     backgroundColor: '#2563eb',
+    width: '100%',
     paddingVertical: 12,
+    textAlign: 'center',
     borderRadius: 8,
     alignItems: 'center',
-  },
-  btnText: {
-    color: '#fff',
-    fontWeight: 'bold',
-    fontSize: 15,
-  },
-  btnOutline: {
-    backgroundColor: '#fff',
-    borderWidth: 1,
-    borderColor: '#2563eb',
-  },
-  btnOutlineText: {
-    color: '#2563eb',
+    color: "#fff"
   },
 });
