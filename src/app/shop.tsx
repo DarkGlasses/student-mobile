@@ -9,20 +9,8 @@ export default function Shop() {
         <Text style={styles.text}>เปิดร้านเวลา : 8.00 น.</Text>
         <Text style={styles.text}>เจ้าของร้าน: นายสิทธิโชค คิดดี</Text>
         <Text style={styles.text}>รหัสนักศึกษา: 68319010015</Text>
-
-        <View style={styles.btnGroup}>
-          <Link href={'/products'} asChild>
-            <Pressable style={styles.btn}>
-              <Text style={styles.btnText}>ดูสินค้า</Text>
-            </Pressable>
-          </Link>
-
-          <Link href={'/order'} asChild>
-            <Pressable style={[styles.btn, styles.btnOutline]}>
-              <Text style={[styles.btnText, styles.btnOutlineText]}>คิดเงิน</Text>
-            </Pressable>
-          </Link>
-        </View>
+        <Link href={'/products'}>ดูสินค้า</Link>
+        <Link href={'/order'}>คำนวนสินค้า</Link>
       </View>
     </View>
   );
